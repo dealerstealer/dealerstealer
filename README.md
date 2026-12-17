@@ -1,16 +1,25 @@
-## Hi there 👋
+![Micro-API Lab](micro-api-lab-banner.png)
 
-<!--
-**dealerstealer/dealerstealer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Micro-API Lab
 
-Here are some ideas to get you started:
+Powerful, affordable data APIs for developers and AI agents. Official open data, clean JSON, pay per call. New APIs every week.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Where to find our APIs
+
+- **Apify:** https://apify.com/dealerstealer
+- **ApyHub:** https://apyhub.com/providers/micro-api-lab
+- **RapidAPI:** https://rapidapi.com/user/dealerstealer
+- **Postman:** https://www.postman.com/dealerstealer-teter
+- **Articles and tutorials:** https://dev.to/dealerstealer
+
+## What we build
+
+- **Vehicles:** VIN decode, safety recalls and owner complaints (NHTSA)
+- **Finance and public records:** SEC EDGAR filings, insider trades, product recalls
+- **Weather:** NOAA hail, tornado and storm history by ZIP
+- **AI and RAG:** HTML to clean Markdown, text chunks, mock test data
+- **Web and business tools:** URL status checks, app reviews, data cleaning
+
+Examples in curl, Python and Node.js: https://github.com/dealerstealer/apify-api-examples
+
+Questions or a feature request: dealerstealer.teter@gmail.com
